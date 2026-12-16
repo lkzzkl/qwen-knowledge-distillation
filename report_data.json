@@ -1,0 +1,157 @@
+{
+  "benchmark_summary": [
+    {
+      "variant": "original",
+      "benchmark": "math",
+      "questions": "500",
+      "pass@1": "0.7145",
+      "pass@2": "0.7936666666666666",
+      "pass@4": "0.86"
+    },
+    {
+      "variant": "teacher",
+      "benchmark": "math",
+      "questions": "500",
+      "pass@1": "0.875",
+      "pass@2": "0.906",
+      "pass@4": "0.926"
+    },
+    {
+      "variant": "sft",
+      "benchmark": "math",
+      "questions": "500",
+      "pass@1": "0.7475",
+      "pass@2": "0.8246666666666667",
+      "pass@4": "0.878"
+    },
+    {
+      "variant": "opd",
+      "benchmark": "math",
+      "questions": "500",
+      "pass@1": "0.7645",
+      "pass@2": "0.839",
+      "pass@4": "0.892"
+    },
+    {
+      "variant": "original",
+      "benchmark": "ifeval",
+      "questions": "541",
+      "pass@1": "0.6959334565619224",
+      "pass@2": "0.7461491065927296",
+      "pass@4": "0.7763401109057301"
+    },
+    {
+      "variant": "teacher",
+      "benchmark": "ifeval",
+      "questions": "541",
+      "pass@1": "0.833641404805915",
+      "pass@2": "0.8592113370301909",
+      "pass@4": "0.8761552680221811"
+    },
+    {
+      "variant": "sft",
+      "benchmark": "ifeval",
+      "questions": "541",
+      "pass@1": "0.6806839186691312",
+      "pass@2": "0.7378311768330253",
+      "pass@4": "0.7744916820702403"
+    },
+    {
+      "variant": "opd",
+      "benchmark": "ifeval",
+      "questions": "541",
+      "pass@1": "0.6806839186691312",
+      "pass@2": "0.7390634627233518",
+      "pass@4": "0.7763401109057301"
+    }
+  ],
+  "teacher_recovery": {
+    "sft": {
+      "pass_at_1": 0.7475,
+      "gain_over_original_pp": 3.300000000000003,
+      "gap_to_teacher_pp": 12.749999999999995
+    },
+    "opd": {
+      "pass_at_1": 0.7645,
+      "gain_over_original_pp": 4.999999999999993,
+      "gap_to_teacher_pp": 11.050000000000004
+    },
+    "closer_to_teacher": "opd"
+  },
+  "math_by_level": {
+    "2": {
+      "questions": 90,
+      "pass_at_1": {
+        "original": 0.8416666666666667,
+        "teacher": 0.9722222222222222,
+        "sft": 0.8805555555555555,
+        "opd": 0.8888888888888888
+      },
+      "sft_wins": 6,
+      "opd_wins": 11,
+      "ties": 73
+    },
+    "5": {
+      "questions": 134,
+      "pass_at_1": {
+        "original": 0.4701492537313433,
+        "teacher": 0.7182835820895522,
+        "sft": 0.5093283582089553,
+        "opd": 0.4925373134328358
+      },
+      "sft_wins": 33,
+      "opd_wins": 30,
+      "ties": 71
+    },
+    "3": {
+      "questions": 105,
+      "pass_at_1": {
+        "original": 0.8214285714285714,
+        "teacher": 0.9285714285714286,
+        "sft": 0.8380952380952381,
+        "opd": 0.8761904761904762
+      },
+      "sft_wins": 9,
+      "opd_wins": 23,
+      "ties": 73
+    },
+    "4": {
+      "questions": 128,
+      "pass_at_1": {
+        "original": 0.71484375,
+        "teacher": 0.892578125,
+        "sft": 0.76171875,
+        "opd": 0.8046875
+      },
+      "sft_wins": 12,
+      "opd_wins": 27,
+      "ties": 89
+    },
+    "1": {
+      "questions": 43,
+      "pass_at_1": {
+        "original": 0.9476744186046512,
+        "teacher": 0.9767441860465116,
+        "sft": 0.9476744186046512,
+        "opd": 0.9593023255813954
+      },
+      "sft_wins": 2,
+      "opd_wins": 3,
+      "ties": 38
+    }
+  },
+  "ifeval_transitions": {
+    "sft": {
+      "retained": 407,
+      "lost": 13,
+      "gained": 12,
+      "still_failing": 109
+    },
+    "opd": {
+      "retained": 399,
+      "lost": 21,
+      "gained": 21,
+      "still_failing": 100
+    }
+  }
+}
